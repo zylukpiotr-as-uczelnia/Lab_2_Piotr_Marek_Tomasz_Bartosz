@@ -1,0 +1,1 @@
+import java.util.*; public class BackendService { private final List<String> users = new ArrayList<>(); public void addUser(String user) { if (user != null && !user.isBlank()) users.add(user); } public List<String> getUsers() { return users; } }
